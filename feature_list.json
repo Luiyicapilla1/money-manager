@@ -1,0 +1,22 @@
+{
+  "project": "money-manager",
+  "description": "CLI minimalista de administración de mis gastos y mis ingresos mensuales para poder gestionarme mi dinero.",
+  "rules": {
+    "one_feature_at_a_time": true,
+    "require_tests_to_close": true,
+    "require_approved_spec_to_implement": true,
+    "valid_status": ["pending", "spec_ready", "in_progress", "done", "blocked"],
+    "sdd_required_when": "feature has \"sdd\": true"
+  },
+  "features": [
+    {
+      "id": 1,
+      "name": "initial_mokup",
+      "title": "Mokup inicial",
+      "description": "Crear un mokup inicial de la aplicación, quiero ",
+      "acceptance": [],
+      "sdd": "true",
+      "status": "done"
+    }
+  ]
+}
